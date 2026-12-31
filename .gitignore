@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+functions/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Private backend / Firebase rules & functions (keep local only)
+firestore.rules
+functions/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
