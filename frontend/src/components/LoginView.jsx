@@ -122,7 +122,7 @@ export default function LoginView({ onSuccess }) {
                   setEmail(e.target.value);
                   if (error) setError('');
                 }}
-                placeholder="admin@frndzo.com"
+                placeholder="Enter email"
                 disabled={status !== 'idle'}
                 className="w-full rounded-xl border border-sky-400/15 bg-[#060c1d]/90 pl-10 pr-4 py-3 text-sm text-white placeholder-slate-500 outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 transition disabled:opacity-60"
               />
